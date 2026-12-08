@@ -11,12 +11,12 @@ export default function Projects() {
         <div className="mt-8">
           <ProjectAccordion title="on my own">
             <ProjectFeature
-              projName="Mock Bank API "
-              techStack="Go | PostgreSQL | Docker | GitHub Actions"
-              about="A backend for a fake bank, built while working through a Go backend course. Users can sign up, log in securely, and send money between accounts. I set up automatic testing so every code change gets checked, utilized sqlc to generate code, and used token authentication in both JWT and PASETO to validate requests."
-              imgSrc="bank.jpg"
-              githubLink="https://github.com/noahstew/mock-bank-api"
-              demoLink=""
+              projName="sonk.party"
+              techStack="Go | Next.js | PostgreSQL | WebSockets "
+              about="Browser-based multiplayer party game where friends join a room by code or link and play from their own devices, no shared host screen needed!  Built a Go backend that runs live game rooms over WebSockets, with reconnection support and room owner controls.  The frontend was built in Next.js and deployed with Vercel, with the backend hosted on Render, data stored in a Neon DB and GitHub Actions handling testing and deployment."
+              imgSrc="sonk-party.png"
+              githubLink="https://github.com/noahstew/soc-party"
+              demoLink="https://sonk.party"
             />
             <ProjectFeature
               projName="Survivordle"
